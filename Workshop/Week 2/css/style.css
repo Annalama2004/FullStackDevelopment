@@ -1,0 +1,219 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f9ff;
+    color: #333333;
+    line-height: 1.6;
+}
+
+h2 {
+    color: #236b9a;
+}
+
+header {
+    background-color: #ffffff;
+    padding: 15px 6%;
+    border-bottom: 1px solid #d9eaf5;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #318ac1;
+    margin: 0;
+}
+
+nav a {
+    color: #333333;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #318ac1;
+}
+
+.welcome {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background-color: #cceaff;
+    padding: 45px 8%;
+    margin: 25px 6%;
+    border-radius: 12px;
+}
+
+.welcome div {
+    flex: 1;
+}
+
+.welcome figure {
+    flex: 1;
+    margin: 0;
+}
+
+.welcome img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.welcome h1 {
+    color: #236b9a;
+    font-size: 2.5em;
+}
+
+.welcome-label {
+    color: #318ac1;
+    font-weight: bold;
+}
+
+figcaption {
+    text-align: center;
+    color: #555555;
+    font-size: 0.9em;
+}
+
+.button {
+    display: inline-block;
+    background-color: #318ac1;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.button:hover {
+    background-color: #236b9a;
+}
+
+.topics {
+    padding: 25px 6%;
+}
+
+.topic-list {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 20px;
+}
+
+.topic-card {
+    background-color: white;
+    border: 1px solid #d9eaf5;
+    border-radius: 10px;
+    padding: 18px;
+}
+
+.topic-card:hover {
+    border-color: #318ac1;
+}
+
+.topic-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.topic-card h3 {
+    color: #318ac1;
+}
+
+.resource-link {
+    display: inline-block;
+    background-color: #dceefa;
+    color: #236b9a;
+    padding: 8px 14px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+.resource-link:hover {
+    background-color: #318ac1;
+    color: white;
+}
+
+.topic-info {
+    color: #318ac1;
+    font-weight: bold;
+}
+
+.dashboard,
+.extra-content {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 20px;
+    padding: 25px 6%;
+}
+
+.box {
+    background-color: white;
+    border: 1px solid #d9eaf5;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.progress-number {
+    color: #318ac1;
+    font-size: 2.5em;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.progress-bar {
+    background-color: #dceefa;
+    height: 12px;
+    border-radius: 10px;
+}
+
+.progress-fill {
+    background-color: #4ba5dc;
+    width: 65%;
+    height: 12px;
+    border-radius: 10px;
+}
+
+.progress-message {
+    color: #318ac1;
+    font-weight: bold;
+}
+
+.extra-content li {
+    margin-bottom: 10px;
+}
+
+.extra-content a {
+    color: #318ac1;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #236b9a;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 30px;
+}
+
+footer h2 {
+    color: white;
+}
+
+.copyright {
+    border-top: 1px solid #83b9da;
+    padding-top: 15px;
+    margin-top: 20px;
+}

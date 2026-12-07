@@ -1,258 +1,132 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="LearnSphere - free learning resources, courses and study tools for students.">
-  <title>Anna - The Study Portal</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anna - StudySpace</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
-  <a class="skip-link" href="#main">Skip to main content</a>
-
-  <header class="site-header" id="home">
-    <div class="wrapper header-inner">
-      <a class="brand" href="#home"><span class="brand-name">Anna</span> <span class="brand-accent">- The Study Portal</span></a>
-      <nav aria-label="Main navigation">
-        <ul class="nav-list">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#courses">Courses</a></li>
-          <li><a href="#resources">Resources</a></li>
-          <li><a href="#media">Media</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="wrapper hero-inner">
-        <div class="hero-text">
-          <p class="pill">Free for all students</p>
-          <h1 id="hero-title">Your friendly space to learn, revise and grow</h1>
-          <p class="hero-lead">Course notes, video lessons, study tips and handy links, all in one place, so you can spend less time searching and more time learning.</p>
-          <div class="hero-buttons">
-            <a class="button button-large" href="#courses">Get started</a>
-            <a class="button button-outline button-large" href="#media">Watch a lesson</a>
-          </div>
+    <header>
+        <div class="header-content">
+            <h2>Anna - StudySpace</h2>
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#topics">Topics</a>
+                <a href="#progress">Progress</a>
+                <a href="#resources">Resources</a>
+            </nav>
         </div>
-        <img src="images/hero.svg" alt="A laptop showing an online course with cards and a progress circle" class="hero-image">
-      </div>
-    </section>
+    </header>
 
-    <section id="features" class="features" aria-labelledby="features-title">
-      <div class="wrapper">
-        <h2 id="features-title" class="center">Everything you need to study well</h2>
-        <p class="section-note center">Simple tools that make learning easier every day.</p>
+    <main>
 
-        <div class="feature-row">
-          <article class="feature">
-            <span class="icon icon-blue" aria-hidden="true">&#128214;</span>
-            <h3>Course notes</h3>
-            <p>Clear weekly notes for every course.</p>
-          </article>
-          <article class="feature">
-            <span class="icon icon-orange" aria-hidden="true">&#127916;</span>
-            <h3>Video lessons</h3>
-            <p>Short videos you can watch anytime.</p>
-          </article>
-          <article class="feature">
-            <span class="icon icon-green" aria-hidden="true">&#9997;&#65039;</span>
-            <h3>Practice quizzes</h3>
-            <p>Test yourself after each lesson.</p>
-          </article>
-          <article class="feature">
-            <span class="icon icon-yellow" aria-hidden="true">&#127911;</span>
-            <h3>Audio focus</h3>
-            <p>Calm sounds to help you concentrate.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <div class="wrapper page-layout">
-
-      <div class="content">
-        <section id="courses" aria-labelledby="courses-title">
-          <h2 id="courses-title">Featured courses</h2>
-          <p class="section-note">Every course has weekly notes, exercises and a short quiz.</p>
-
-          <div class="card-grid">
-            <article class="card">
-              <img src="images/course-web.svg" alt="Illustration of a web page layout">
-              <div class="card-body">
-                <h3>Web Development Basics</h3>
-                <p>Build pages with HTML and CSS, from page structure to responsive layout.</p>
-                <ul class="meta-list">
-                  <li>Beginner</li>
-                  <li>6 weeks</li>
-                </ul>
-                <a class="card-link" href="#resources">See resources &rarr;</a>
-              </div>
-            </article>
-
-            <article class="card">
-              <img src="images/course-db.svg" alt="Illustration of stacked database discs">
-              <div class="card-body">
-                <h3>Introduction to Databases</h3>
-                <p>Design tables, write SQL queries and connect a database to a website.</p>
-                <ul class="meta-list">
-                  <li>Beginner</li>
-                  <li>5 weeks</li>
-                </ul>
-                <a class="card-link" href="#resources">See resources &rarr;</a>
-              </div>
-            </article>
-
-            <article class="card">
-              <img src="images/course-js.svg" alt="Illustration of a JavaScript badge">
-              <div class="card-body">
-                <h3>Programming with JavaScript</h3>
-                <p>Learn variables, functions, events and how to change a page with the DOM.</p>
-                <ul class="meta-list">
-                  <li>Intermediate</li>
-                  <li>8 weeks</li>
-                </ul>
-                <a class="card-link" href="#resources">See resources &rarr;</a>
-              </div>
-            </article>
-          </div>
-        </section>
-
-        <section id="resources" aria-labelledby="resources-title">
-          <h2 id="resources-title">Learning resources</h2>
-          <p class="section-note">External links open in a new tab.</p>
-
-          <div class="resource-list">
-            <article class="resource">
-              <h3>HTML Reference</h3>
-              <p>Every HTML element explained with examples.</p>
-              <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener">Open MDN HTML docs</a>
-            </article>
-            <article class="resource">
-              <h3>CSS Layout Guide</h3>
-              <p>Learn Flexbox, Grid and positioning step by step.</p>
-              <a href="https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout" target="_blank" rel="noopener">Open the layout guide</a>
-            </article>
-            <article class="resource">
-              <h3>Flexbox Froggy</h3>
-              <p>A fun game that teaches Flexbox.</p>
-              <a href="https://flexboxfroggy.com/" target="_blank" rel="noopener">Play Flexbox Froggy</a>
-            </article>
-            <article class="resource">
-              <h3>Grid Garden</h3>
-              <p>Grow your garden and learn CSS Grid.</p>
-              <a href="https://cssgridgarden.com/" target="_blank" rel="noopener">Play Grid Garden</a>
-            </article>
-            <article class="resource">
-              <h3>Can I Use</h3>
-              <p>Check which browsers support a feature.</p>
-              <a href="https://caniuse.com/" target="_blank" rel="noopener">Open Can I Use</a>
-            </article>
-          </div>
-        </section>
-
-        <section id="media" aria-labelledby="media-title">
-          <h2 id="media-title">Watch and listen</h2>
-
-          <div class="media-grid">
-            <figure class="media-video">
-              <video controls poster="images/study-desk.jpg" preload="metadata">
-                <source src="video/lesson.mp4" type="video/mp4">
-                Your browser does not support the video element.
-                <a href="video/lesson.mp4">Download the video</a>.
-              </video>
-              <figcaption>Video lesson: how to plan a study session (12 seconds).</figcaption>
-            </figure>
-
+        <section class="welcome" id="home">
+            <div>
+                <p class="welcome-label">YOUR COMPUTING STUDY SPACE</p>
+                <h1>Learn Computing, One Step at a Time</h1>
+                <p>Explore programming, AI and web development in one place.</p>
+                <a href="#topics" class="button">Start Learning</a>
+            </div>
             <figure>
-              <audio controls preload="metadata">
-                <source src="audio/podcast.mp3" type="audio/mpeg">
-                Your browser does not support the audio element.
-                <a href="audio/podcast.mp3">Download the audio</a>.
-              </audio>
-              <figcaption>Podcast to listen too!.</figcaption>
+                <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600" alt="Laptop showing code on a desk">
+                <figcaption>Learn something new every day.</figcaption>
             </figure>
-
-            <figure>
-              <img src="images/study-desk.svg" alt="A tidy study desk with a stack of books and a lamp">
-              <figcaption>A tidy desk makes it easier to focus. Keep only what you need.</figcaption>
-            </figure>
-          </div>
         </section>
 
-      </div>
+        <section class="topics" id="topics">
+            <h2>Explore Topics</h2>
+            <p>Pick a topic, read the overview, then watch or listen to learn more.</p>
 
-      <aside class="sidebar" aria-labelledby="corner-title">
-        <h2 id="corner-title">Study corner</h2>
+            <div class="topic-list">
 
-        <section class="widget">
-          <h3>Study tips</h3>
-          <ol>
-            <li>Study in 25-minute sessions.</li>
-            <li>Rewrite notes in your own words.</li>
-            <li>Test yourself before rereading.</li>
-          </ol>
+                <article class="topic-card">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600" alt="Code on a computer screen">
+                    <h3>Object-Oriented Programming</h3>
+                    <p>OOP organises code into objects made from classes, like a blueprint. It makes programs easier to reuse and update.</p>
+                    <a class="resource-link" href="https://www.w3schools.com/html/mov_bbb.mp4" target="_blank">Watch Video</a>
+                    <a class="resource-link" href="https://www.w3schools.com/html/horse.mp3" target="_blank">Listen to Audio</a>
+                    <p class="topic-info">Beginner - 6 Weeks</p>
+                </article>
+
+                <article class="topic-card">
+                    <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600" alt="Artificial intelligence illustration">
+                    <h3>Artificial Intelligence</h3>
+                    <p>AI lets computers learn from data and make decisions. It powers voice assistants, chatbots and smart suggestions.</p>
+                    <a class="resource-link" href="https://www.w3schools.com/html/movie.mp4" target="_blank">Watch Video</a>
+                    <a class="resource-link" href="https://www.w3schools.com/html/horse.mp3" target="_blank">Listen to Audio</a>
+                    <p class="topic-info">Intermediate - 8 Weeks</p>
+                </article>
+
+                <article class="topic-card">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600" alt="Close-up of a computer circuit board">
+                    <h3>Technology Today</h3>
+                    <p>Technology combines hardware and software to run our daily lives. Learn about the cloud, cyber security and smart devices.</p>
+                    <a class="resource-link" href="https://www.w3schools.com/html/mov_bbb.mp4" target="_blank">Watch Video</a>
+                    <a class="resource-link" href="https://www.w3schools.com/html/horse.mp3" target="_blank">Listen to Audio</a>
+                    <p class="topic-info">Beginner - 4 Weeks</p>
+                </article>
+
+                <article class="topic-card">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600" alt="Laptop with web code on a desk">
+                    <h3>Web Development</h3>
+                    <p>Build websites with HTML for structure, CSS for style and JavaScript for interaction.</p>
+                    <a class="resource-link" href="https://www.w3schools.com/html/movie.mp4" target="_blank">Watch Video</a>
+                    <a class="resource-link" href="https://www.w3schools.com/html/horse.mp3" target="_blank">Listen to Audio</a>
+                    <p class="topic-info">Beginner - 6 Weeks</p>
+                </article>
+
+            </div>
         </section>
 
-        <section class="widget">
-          <h3>Upcoming deadlines</h3>
-          <ul>
-            <li><strong>Week 2:</strong> HTML quiz</li>
-            <li><strong>Week 4:</strong> CSS layout exercise</li>
-            <li><strong>Week 8:</strong> Mid-term project</li>
-          </ul>
+        <section class="dashboard" id="progress">
+
+            <div class="box">
+                <h2>Your Study Progress</h2>
+                <p class="progress-number">65%</p>
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <p class="progress-message">You're making good progress!</p>
+            </div>
+
+            <div class="box">
+                <h2>Daily Reminder</h2>
+                <p>Practise makes progress. Spend 30 minutes coding today.</p>
+            </div>
+
         </section>
 
-        <section class="widget">
-          <h3>Useful links</h3>
-          <ul>
-            <li><a href="https://www.w3schools.com/" target="_blank" rel="noopener">W3Schools tutorials</a></li>
-            <li><a href="https://validator.w3.org/" target="_blank" rel="noopener">Check your HTML</a></li>
-          </ul>
+        <section class="extra-content" id="resources">
+
+            <div class="box">
+                <h2>Learning Resources</h2>
+                <ul>
+                    <li><a href="https://www.w3schools.com/" target="_blank">W3Schools</a> - HTML, CSS and JavaScript.</li>
+                    <li><a href="https://developer.mozilla.org/" target="_blank">MDN Web Docs</a> - Web development guides.</li>
+                    <li><a href="https://www.elementsofai.com/" target="_blank">Elements of AI</a> - Free AI course.</li>
+                </ul>
+            </div>
+
+            <div class="box">
+                <h2>Did You Know?</h2>
+                <ul>
+                    <li>The first website went online in 1991.</li>
+                    <li>The term "Artificial Intelligence" was first used in 1956.</li>
+                    <li>An early computer "bug" was a real moth found in a computer in 1947.</li>
+                </ul>
+            </div>
+
         </section>
-      </aside>
 
-    </div>
+    </main>
 
-    <section class="cta" aria-labelledby="cta-title">
-      <div class="wrapper cta-inner">
-        <h2 id="cta-title">Ready to start learning?</h2>
-        <p>Pick a course and take your first step today.</p>
-        <a class="button button-light button-large" href="#courses">Let's begin</a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer" id="contact">
-    <div class="wrapper footer-grid">
-      <section>
-        <h2>The Study Portal</h2>
-        <p>Free learning resources for students.</p>
-      </section>
-      <section>
-        <h2>Explore</h2>
-        <ul>
-          <li><a href="#courses">Courses</a></li>
-          <li><a href="#resources">Resources</a></li>
-          <li><a href="#media">Media</a></li>
-        </ul>
-      </section>
-      <section>
-        <h2>Contact</h2>
-        <address>
-          Herald College Kathmandu, Naxal<br>
-          <a href="mailto:hello@learnsphere.example">hello@learnsphere.example</a>
-        </address>
-      </section>
-    </div>
-    <p class="copyright wrapper">&copy; 2026 The Study Portal. Built for the Week 1 workshop by Anna Lama.</p>
-  </footer>
+    <footer>
+        <p>Learn, practise and achieve your goals.</p>
+        <p class="copyright">&copy; 2026 StudySpace. All rights reserved.</p>
+    </footer>
 
 </body>
 </html>
