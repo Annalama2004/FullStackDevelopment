@@ -1,0 +1,80 @@
+--TABLE CREATION
+CREATE TABLE Level (
+    LevelID INT PRIMARY KEY,
+    LevelName VARCHAR(50) NOT NULL
+);
+
+CREATE TABLE Course (
+    CourseID INT PRIMARY KEY,
+    Title VARCHAR(100) NOT NULL,
+    Description VARCHAR(255),
+    ImageUrl VARCHAR(255),
+    ImageAlt VARCHAR(100),
+    VideoUrl VARCHAR(255),
+    AudioUrl VARCHAR(255),
+    LengthWeeks INT,
+    LevelID INT,
+    FOREIGN KEY (LevelID) REFERENCES Level(LevelID)
+);
+
+CREATE TABLE Resource (
+    ResourceID INT PRIMARY KEY,
+    Name VARCHAR(100) NOT NULL,
+    URL VARCHAR(255),
+    Description VARCHAR(255),
+    CourseID INT,
+    FOREIGN KEY (CourseID) REFERENCES Course(CourseID)
+);
+
+--DATA INSERTION
+INSERT INTO Level (LevelID, LevelName) VALUES
+(1, 'Beginner'),
+(2, 'Intermediate');
+
+INSERT INTO Course (CourseID, Title, Description, ImageUrl, ImageAlt, VideoUrl, AudioUrl, LengthWeeks, LevelID) VALUES
+(1, 'Object-Oriented Programming', 'OOP organises code into objects made from classes, like a blueprint. It makes programs easier to reuse and update.', 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600', 'Code on a computer screen', 'https://www.w3schools.com/html/mov_bbb.mp4', 'https://www.w3schools.com/html/horse.mp3', 6, 1),
+(2, 'Artificial Intelligence', 'AI lets computers learn from data and make decisions. It powers voice assistants, chatbots and smart suggestions.', 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600', 'Artificial intelligence illustration', 'https://www.w3schools.com/html/movie.mp4', 'https://www.w3schools.com/html/horse.mp3', 8, 2),
+(3, 'Technology Today', 'Technology combines hardware and software to run our daily lives. Learn about the cloud, cyber security and smart devices.', 'https://images.unsplash.com/photo-1518770660439-4636190af475?w=600', 'Close-up of a computer circuit board', 'https://www.w3schools.com/html/mov_bbb.mp4', 'https://www.w3schools.com/html/horse.mp3', 4, 1),
+(4, 'Web Development', 'Build websites with HTML for structure, CSS for style and JavaScript for interaction.', 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600', 'Laptop with web code on a desk', 'https://www.w3schools.com/html/movie.mp4', 'https://www.w3schools.com/html/horse.mp3', 6, 1);
+
+INSERT INTO Resource (ResourceID, Name, URL, Description, CourseID) VALUES
+(1, 'W3Schools', 'https://www.w3schools.com/', 'HTML, CSS and JavaScript.', 4),
+(2, 'MDN Web Docs', 'https://developer.mozilla.org/', 'Web development guides.', 4),
+(3, 'Elements of AI', 'https://www.elementsofai.com/', 'Free AI course.', 2);
+
+
+
+--Join Query
+--INNER JOIN
+SELECT r.Name, r.URL, c.Title
+FROM Resource r
+INNER JOIN Course c ON r.CourseID = c.CourseID;
+
+--LEFT JOIN
+SELECT c.Title, r.Name
+FROM Course c
+LEFT JOIN Resource r ON c.CourseID = r.CourseID;
+
+--Create View
+CREATE VIEW course_resources AS
+SELECT c.Title, l.LevelName, r.Name, r.URL
+FROM Course c
+INNER JOIN Level l ON c.LevelID = l.LevelID
+INNER JOIN Resource r ON c.CourseID = r.CourseID;
+
+--AGGREGATION & GROUP BY
+SELECT l.LevelName, COUNT(*) AS NumberOfCourses, SUM(c.LengthWeeks) AS TotalWeeks
+FROM Course c
+INNER JOIN Level l ON c.LevelID = l.LevelID
+GROUP BY l.LevelName;
+
+--CTE
+WITH ResourceCounts AS (
+    SELECT CourseID, COUNT(*) AS ResourceCount
+    FROM Resource
+    GROUP BY CourseID
+)
+SELECT c.Title, rc.ResourceCount
+FROM Course c
+INNER JOIN ResourceCounts rc ON c.CourseID = rc.CourseID;
+
